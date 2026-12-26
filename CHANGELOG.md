@@ -50,6 +50,12 @@ Bottom level categories:
 - Fix a texture id leak when surface acquire returns no texture. By @jnb in [#10184](https://github.com/gfx-rs/wgpu/pull/10184).
 - Fix a use after free of a mapped buffer when its device is lost or destroyed. By @uael in [#10593](https://github.com/gfx-rs/wgpu/pull/10593).
 
+### Performance
+
+#### DX12
+
+- Use write-back instead of write-combined memory for mappable upload buffers on software adapters (WARP), which read it back on the CPU. By @davidmann4.
+
 ## v30.0.1 (2026-08-21)
 
 ### Bug Fixes
