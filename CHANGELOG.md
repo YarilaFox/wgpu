@@ -48,6 +48,12 @@ Bottom level categories:
 
 - Keep text and thin lines sharp in restored DX12 windows by disabling swap-chain stretching for HWND targets. By @YarilaFox in [#1](https://github.com/storytold/wgpu/pull/1).
 
+### Performance
+
+#### DX12
+
+- Use write-back instead of write-combined memory for mappable upload buffers on software adapters (WARP), which read it back on the CPU. By @davidmann4.
+
 ## v30.0.2 (2026-11-12)
 
 ### Bug Fixes
